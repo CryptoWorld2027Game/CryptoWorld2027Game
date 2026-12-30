@@ -1,5 +1,20 @@
 ## Hi there 👋
+CryptoWorld2027Game 🌍
 
+Welcome to CryptoWorld2027Game!
+
+🎮 A crypto-themed gaming project.
+
+##About
+
+This repository is for developing my crypto game.
+ ## Status
+
+🚧 Project under development.
+
+## Developer
+
+CryptoWorld2027Game
 <!--
 **CryptoWorld2027Game/CryptoWorld2027Game** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
